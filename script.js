@@ -543,7 +543,7 @@
     const rawDt = clock.getDelta();
     const dt = Math.min(rawDt, 0.05);
     const time = clock.elapsedTime;
-    if (document.body.classList.contains('letter-open')) return;   // la carta tapa todo: no gastar GPU detrás
+    if (document.body.classList.contains('letter-open') || document.body.classList.contains('bouquet-open')) return;   // la carta tapa todo: no gastar GPU detrás
     if (time > 3 && quality < 2) {
       emaDt += (Math.min(rawDt, 0.2) - emaDt) * 0.08;
       if (emaDt > 0.031) { slowT += rawDt; if (slowT > 2) { setQuality(quality + 1); slowT = 0; emaDt = 0.016; } } else slowT = 0;
