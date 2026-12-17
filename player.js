@@ -95,7 +95,6 @@
     if (!card) return;
     const tile = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bt')) || 4.5;
     card.style.clipPath = stepClip(card.offsetWidth, card.offsetHeight, 18, Math.max(2, tile * 0.8));
-    if (lyrOpen && lyrCard.offsetWidth) lyrCard.style.clipPath = stepClip(lyrCard.offsetWidth, lyrCard.offsetHeight, 18, Math.max(2, tile * 0.8));
   }
 
   // ---------- letra sincronizada ----------
